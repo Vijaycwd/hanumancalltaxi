@@ -1,0 +1,30 @@
+.hct-radius-notice {
+    margin: 12px 0;
+    padding: 16px;
+    border: 1px solid #f2b84b;
+    border-radius: 10px;
+    background: #fff8e8;
+    color: #493719;
+}
+.hct-radius-notice[hidden] { display: none; }
+.hct-radius-title { display: block; color: #7a3e08; font-size: 17px; }
+.hct-radius-notice p { margin: 8px 0; color: #493719; }
+.hct-radius-distance { font-weight: 700; }
+.hct-radius-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.hct-radius-actions a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 7px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+.hct-radius-call { background: #c2410c; }
+.hct-radius-whatsapp { background: #15803d; }
+@media (max-width: 520px) {
+    .hct-radius-actions { display: grid; grid-template-columns: 1fr; }
+    .hct-radius-actions a { width: 100%; }
+}

@@ -1,0 +1,146 @@
+@media (max-width: 760px) {
+    .hct-available-car-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hct-available-car {
+        display: grid;
+        grid-template-columns: 58px minmax(0, 1fr) minmax(98px, 120px);
+        grid-template-rows: minmax(0, 1fr);
+        align-items: stretch;
+        gap: 8px;
+        min-height: 126px;
+        padding: 10px;
+        border: 1px solid #d7dce3;
+        border-radius: 9px;
+        background: #fff;
+        box-shadow: none;
+    }
+
+    .hct-available-car-image {
+        grid-column: 1;
+        grid-row: 1;
+        align-self: start;
+        padding-top: 4px;
+    }
+
+    .hct-available-car-image > img,
+    .hct-available-car-image > .hct-available-car-placeholder {
+        width: 100%;
+        height: 48px;
+    }
+
+    .hct-available-car-details {
+        display: grid;
+        grid-column: 2;
+        grid-row: 1;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto 1fr;
+        align-content: stretch;
+        align-items: start;
+        gap: 3px;
+        min-width: 0;
+    }
+
+    .hct-available-car-category {
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+        overflow: hidden;
+        font-size: 14px;
+        line-height: 1.2;
+        text-overflow: ellipsis;
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+
+    .hct-available-car-name {
+        grid-column: 1;
+        grid-row: 2;
+        margin: 0;
+        overflow: hidden;
+        font-size: 11px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .hct-available-car-ac-toggle {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: start;
+        margin: 3px 0 0;
+    }
+
+    .hct-available-car-ac-option {
+        min-height: 28px;
+        padding: 4px 8px;
+        font-size: 11px!important;
+    }
+
+    .hct-available-car-specs {
+        grid-column: 1;
+        grid-row: 4;
+        gap: 3px;
+        margin: 5px 0 0;
+        padding: 6px 0 0;
+        border-top: 1px solid #e3e7ed;
+        font-size: 11px;
+        line-height: 1.35;
+    }
+
+    .hct-available-car-specs li { padding-left: 11px; }
+
+    .hct-available-car-booking {
+        display: grid;
+        grid-column: 3;
+        grid-row: 1;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        align-items: start;
+        gap: 2px;
+        text-align: right;
+    }
+
+    .hct-available-car-fare {
+        grid-column: 1;
+        grid-row: 1;
+        align-self: start;
+        justify-self: end;
+        font-size: 19px;
+        line-height: 1.2;
+    }
+
+    .hct-available-car-fare-label {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: end;
+        font-size: 10px;
+        line-height: 1.25;
+    }
+
+    .hct-available-book-button {
+        grid-column: 1;
+        grid-row: 4;
+        justify-self: stretch;
+        width: 100%;
+        min-height: 40px;
+        margin: 4px 0 0;
+        padding: 0 8px;
+        font-size: 12px;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 390px) {
+    .hct-available-car {
+        grid-template-columns: 50px minmax(0, 1fr) minmax(88px, 104px);
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .hct-available-car-category { font-size: 12px; }
+    .hct-available-car-fare { font-size: 17px; }
+    .hct-available-car-ac-option { padding-right: 6px; padding-left: 6px; font-size: 10px!important; }
+}

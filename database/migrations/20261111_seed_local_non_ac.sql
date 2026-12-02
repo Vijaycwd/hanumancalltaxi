@@ -1,0 +1,39 @@
+INSERT IGNORE INTO tariffs (
+    cab_id,
+    trip_type,
+    package_name,
+    hours,
+    km_limit,
+    included_km,
+    ac,
+    base_fare,
+    extra_km_rate,
+    extra_hour_rate,
+    rate_per_km,
+    min_km_per_day,
+    driver_bata_per_day,
+    night_charge,
+    waiting_charge,
+    is_verified,
+    updated_by
+)
+SELECT
+    cab_id,
+    trip_type,
+    package_name,
+    hours,
+    km_limit,
+    included_km,
+    0,
+    base_fare,
+    extra_km_rate,
+    extra_hour_rate,
+    rate_per_km,
+    min_km_per_day,
+    driver_bata_per_day,
+    night_charge,
+    waiting_charge,
+    is_verified,
+    updated_by
+FROM tariffs
+WHERE trip_type = 'local' AND ac = 1;

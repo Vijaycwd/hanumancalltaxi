@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 310" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Hanuman Call Taxi Vellore</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0878d1"/>
+      <stop offset="1" stop-color="#073f91"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8b00"/>
+      <stop offset="1" stop-color="#f04b00"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path fill="url(#blue)" d="M47 268 79 77Q86 31 128 31h77q39 0 32 40l-34 197h-53l31-185h-57l-31 185z"/>
+    <path fill="url(#orange)" d="M71 270c17-68 60-113 133-132 29-8 61-8 93-8l11-61h-81c-77 0-120 27-159 81L47 270z"/>
+    <path fill="#f04b00" d="m57 253 22 35h67c27 0 43-18 49-47l13-68-55 10-15 70z"/>
+    <path fill="#073f91" d="m199 267 33-194q4-24 29-37l26 44-31 187z" opacity=".96"/>
+    <path fill="none" stroke="#ff8b00" stroke-width="9" d="M317 57h178m-157 20h116m-90 20h72"/>
+    <path fill="none" stroke="#f04b00" stroke-width="9" d="M605 57h319"/>
+    <path fill="none" stroke="url(#blue)" stroke-linecap="round" stroke-width="13" d="M512 57c85 0 101-43 177-43h75c55 0 83 48 113 48"/>
+    <text x="310" y="174" fill="url(#orange)" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="900" letter-spacing="1">HANUMAN</text>
+    <text x="310" y="256" fill="url(#blue)" font-family="Arial, Helvetica, sans-serif" font-size="77" font-weight="900" letter-spacing="1">CALL TAXI</text>
+    <path fill="#f47713" d="M310 286h112v7H310zm504 0h112v7H814z"/>
+    <text x="505" y="296" fill="#114b91" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="8" text-anchor="middle">VELLORE</text>
+  </g>
+</svg>

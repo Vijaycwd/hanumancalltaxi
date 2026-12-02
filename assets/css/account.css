@@ -1,0 +1,283 @@
+:root {
+    --account-navy: #102b52;
+    --account-ink: #172d4c;
+    --account-muted: #687b92;
+    --account-orange: #f47713;
+    --account-border: #dce5ee;
+    --account-soft: #f4f8fc;
+    --account-green: #16875b;
+}
+
+* { box-sizing: border-box; }
+
+body.hct-account-page {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--account-soft);
+    color: var(--account-ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hct-account-shell {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 18px;
+}
+
+.hct-account-brand {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 24px;
+    color: var(--account-navy);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: .04em;
+    text-decoration: none;
+}
+
+.hct-account-brand span {
+    color: var(--account-orange);
+    font-size: 10px;
+    letter-spacing: .08em;
+}
+
+.hct-account-card,
+.hct-dashboard-card {
+    border: 1px solid var(--account-border);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 12px 34px rgba(16, 43, 82, .08);
+}
+
+.hct-account-card {
+    width: min(100%, 480px);
+    padding: clamp(24px, 6vw, 42px);
+}
+
+.hct-account-eyebrow {
+    margin: 0 0 9px;
+    color: var(--account-orange);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.hct-account-card h1,
+.hct-dashboard h1 {
+    margin: 0;
+    color: var(--account-navy);
+    font-size: clamp(25px, 5vw, 34px);
+    line-height: 1.15;
+}
+
+.hct-account-intro,
+.hct-dashboard-heading p,
+.hct-section-heading p {
+    color: var(--account-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.hct-account-intro { margin: 12px 0 27px; }
+
+.hct-account-form {
+    display: grid;
+    gap: 10px;
+}
+
+.hct-account-form label,
+.hct-search-form label {
+    margin-top: 4px;
+    color: var(--account-ink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hct-account-form label span { color: var(--account-muted); font-weight: 400; }
+
+.hct-account-form input,
+.hct-account-form select,
+.hct-search-form input,
+.hct-admin-booking-form input,
+.hct-admin-booking-form select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 12px;
+    border: 1px solid #cbd7e3;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--account-ink);
+    font: inherit;
+}
+
+.hct-account-form input:focus,
+.hct-account-form select:focus,
+.hct-search-form input:focus,
+.hct-admin-booking-form input:focus,
+.hct-admin-booking-form select:focus {
+    border-color: var(--account-orange);
+    outline: 3px solid rgba(244, 119, 19, .14);
+}
+
+.hct-account-form input[readonly] { background: #f4f7fa; color: var(--account-muted); }
+
+.hct-phone-input {
+    display: grid;
+    grid-template-columns: minmax(132px, .85fr) minmax(0, 1.15fr);
+    gap: 8px;
+}
+
+.hct-account-button {
+    display: inline-flex;
+    min-height: 45px;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--account-orange);
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hct-account-button:hover { background: #db6209; }
+.hct-account-button:disabled { cursor: wait; opacity: .65; }
+.hct-account-button-link { width: auto; }
+
+.hct-account-link-button {
+    padding: 8px;
+    border: 0;
+    background: transparent;
+    color: var(--account-navy);
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+.hct-account-link-button:disabled { color: #92a0b0; cursor: default; text-decoration: none; }
+.hct-otp-destination { margin: 0 0 5px; color: var(--account-muted); font-size: 14px; line-height: 1.5; }
+.hct-account-help { margin: 4px 0; color: var(--account-muted); font-size: 13px; line-height: 1.5; }
+.hct-account-message { min-height: 20px; margin: 12px 0 0; color: #a42a21; font-size: 13px; line-height: 1.5; }
+.hct-account-message.is-success { color: var(--account-green); }
+.hct-account-back { display: inline-block; margin-top: 20px; color: var(--account-muted); font-size: 13px; text-decoration: none; }
+.hct-account-back:hover { color: var(--account-orange); }
+.hct-account-mode-toggle { padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; }
+.hct-account-footer { margin: 18px 0 0; color: var(--account-muted); font-size: 12px; text-align: center; }
+
+.hct-account-topbar {
+    display: flex;
+    min-height: 66px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px max(22px, calc((100% - 1220px) / 2));
+    border-bottom: 1px solid var(--account-border);
+    background: #fff;
+}
+
+.hct-account-topbar .hct-account-brand { margin: 0; }
+.hct-account-topbar nav { display: flex; align-items: center; gap: 18px; }
+.hct-account-topbar nav a { color: var(--account-navy); font-size: 13px; text-decoration: none; }
+
+.hct-dashboard {
+    width: min(1220px, calc(100% - 36px));
+    margin: 36px auto 60px;
+}
+
+.hct-dashboard-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.hct-dashboard-heading p { max-width: 650px; margin: 9px 0 0; }
+.hct-dashboard-grid { display: grid; grid-template-columns: minmax(260px, .75fr) minmax(0, 1.65fr); gap: 18px; align-items: start; }
+.hct-dashboard-card { min-width: 0; padding: 22px; }
+.hct-dashboard-card h2,
+.hct-admin-details h2 { margin: 0; color: var(--account-navy); font-size: 19px; }
+.hct-dashboard-card > h2 { margin-bottom: 16px; }
+.hct-dashboard-card .hct-account-form { gap: 9px; }
+.hct-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.hct-section-heading p { margin: 5px 0 0; font-size: 13px; }
+.hct-booking-list { display: grid; gap: 12px; }
+
+.hct-booking-card,
+.hct-customer-card {
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid var(--account-border);
+    border-radius: 9px;
+    background: #fff;
+}
+
+.hct-booking-card header { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.hct-booking-card h3 { margin: 0; color: var(--account-navy); font-size: 15px; }
+.hct-booking-card p { margin: 5px 0; color: var(--account-muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.hct-booking-status { display: inline-flex; height: fit-content; padding: 4px 8px; border-radius: 20px; background: #edf2f7; color: #52657d; font-size: 11px; font-weight: 700; text-transform: capitalize; }
+.hct-booking-status.status-confirmed { background: #e8f4ff; color: #14659a; }
+.hct-booking-status.status-in_progress { background: #fff3dc; color: #8d5b00; }
+.hct-booking-status.status-completed { background: #e7f6ef; color: #16704c; }
+.hct-booking-status.status-cancelled { background: #fff0ef; color: #a42a21; }
+.hct-booking-driver { padding-top: 8px; border-top: 1px solid #edf1f5; }
+.hct-empty-state { padding: 24px 12px; color: var(--account-muted); font-size: 14px; text-align: center; }
+
+.hct-search-form { display: grid; max-width: 640px; gap: 8px; margin-bottom: 20px; }
+.hct-search-form > div { display: flex; gap: 8px; }
+.hct-search-form .hct-account-button { min-width: 110px; }
+.hct-admin-layout { display: grid; grid-template-columns: minmax(220px, .7fr) minmax(0, 1.5fr); gap: 18px; align-items: start; }
+.hct-customer-list { display: grid; gap: 8px; }
+.hct-customer-card { display: flex; align-items: center; justify-content: space-between; gap: 10px; cursor: pointer; }
+.hct-customer-card:hover,
+.hct-customer-card.is-selected { border-color: var(--account-orange); background: #fffaf5; }
+.hct-customer-card strong,
+.hct-customer-card small { display: block; overflow-wrap: anywhere; }
+.hct-customer-card strong { color: var(--account-navy); font-size: 13px; }
+.hct-customer-card small { margin-top: 4px; color: var(--account-muted); font-size: 12px; }
+.hct-blocked-label { flex: none; color: #a42a21; font-size: 11px; font-weight: 700; }
+.hct-admin-details { min-width: 0; }
+.hct-admin-customer-summary { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.hct-admin-customer-summary p { margin: 5px 0; color: var(--account-muted); font-size: 13px; overflow-wrap: anywhere; }
+.hct-admin-booking-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 12px; }
+.hct-admin-booking-form label { display: grid; gap: 5px; color: var(--account-muted); font-size: 11px; }
+.hct-admin-booking-form button { grid-column: 1 / -1; }
+
+@media (max-width: 760px) {
+    .hct-account-topbar { padding: 10px 16px; }
+    .hct-account-topbar .hct-account-brand { font-size: 15px; }
+    .hct-account-topbar .hct-account-brand span { display: none; }
+    .hct-account-topbar nav { gap: 8px; }
+    .hct-dashboard { width: calc(100% - 24px); margin-top: 24px; }
+    .hct-dashboard-grid,
+    .hct-admin-layout { grid-template-columns: 1fr; }
+    .hct-dashboard-heading { align-items: flex-start; flex-direction: column; }
+    .hct-dashboard-card { padding: 16px; }
+    .hct-admin-booking-form { grid-template-columns: 1fr; }
+    .hct-booking-card header { flex-direction: column; }
+}
+
+@media (max-width: 420px) {
+    .hct-phone-input { grid-template-columns: 1fr; }
+    .hct-phone-input select { min-height: 42px; }
+    .hct-account-topbar .hct-account-brand { max-width: 148px; font-size: 13px; }
+    .hct-search-form > div { align-items: stretch; flex-direction: column; }
+}
+.hct-admin-push-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#adminPushCard h2 { margin-top: 0; }
+#adminPushCard p { margin: 8px 0 16px; }
+
